@@ -15,19 +15,21 @@ const Portfolio: React.FC = () => {
     {
       title: "Nor Senter",
       description:
-        "Webapplikasjon med react/typescript i frontend og firebase i backend",
+        "Frivillig utvikling av en webapplikasjon for NOR-senter. Løsningen er utviklet med React og TypeScript som frontend og Firebase som backend.\b Teknologier: React, TypeScript og Firebase.",
       image: projectImg,
       link: "https://nor-senter.no/",
     },
     {
       title: "Osman Mikael",
-      description: "Portfolio netside",
+      description:
+        "Utvikling av en personlig, responsiv porteføljenettside som presenterer min utdanning, arbeidserfaring, tekniske kompetanse og utviklingsprosjekter.",
       image: projectImg,
       link: "https://osmanmikael.com/",
     },
     {
       title: "Norway Portal",
-      description: "En webapplikasjon med wordpress",
+      description:
+        "Eget webprosjekt utviklet med WordPress og Blocksy, med fokus på responsivt design, brukervennlighet og innholdshåndtering.\b Teknologier: WordPress og Blocksy.",
       image: projectImg,
       link: "https://norwayportal.net/",
     },

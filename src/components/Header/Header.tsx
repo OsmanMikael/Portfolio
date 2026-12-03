@@ -70,7 +70,7 @@ const Header: React.FC = () => {
                     activeSection === "home" ? "active" : ""
                   }`}
                 >
-                  Home
+                  Hjem
                 </a>
               </li>
 
@@ -82,7 +82,7 @@ const Header: React.FC = () => {
                     activeSection === "about" ? "active" : ""
                   }`}
                 >
-                  About
+                  Om meg
                 </a>
               </li>
 
@@ -94,7 +94,7 @@ const Header: React.FC = () => {
                     activeSection === "services" ? "active" : ""
                   }`}
                 >
-                  Services
+                  Kompetanse
                 </a>
               </li>
 
