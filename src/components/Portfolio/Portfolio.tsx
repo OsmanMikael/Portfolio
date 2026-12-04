@@ -1,6 +1,8 @@
 import React, { useEffect } from "react";
 import "./Portfolio.css";
-import projectImg from "../../assets/22.jpg";
+import nor from "../../assets/nor-senter.png";
+import osman from "../../assets/osman-mikael.png";
+import norway from "../../assets/norway-portal.png";
 import ScrollReveal from "scrollreveal";
 
 interface Project {
@@ -16,28 +18,22 @@ const Portfolio: React.FC = () => {
       title: "Nor Senter",
       description:
         "Frivillig utvikling av en webapplikasjon for NOR-senter. Løsningen er utviklet med React og TypeScript som frontend og Firebase som backend.\b Teknologier: React, TypeScript og Firebase.",
-      image: projectImg,
+      image: nor,
       link: "https://nor-senter.no/",
     },
     {
       title: "Osman Mikael",
       description:
         "Utvikling av en personlig, responsiv porteføljenettside som presenterer min utdanning, arbeidserfaring, tekniske kompetanse og utviklingsprosjekter.",
-      image: projectImg,
+      image: osman,
       link: "https://osmanmikael.com/",
     },
     {
       title: "Norway Portal",
       description:
         "Eget webprosjekt utviklet med WordPress og Blocksy, med fokus på responsivt design, brukervennlighet og innholdshåndtering.\b Teknologier: WordPress og Blocksy.",
-      image: projectImg,
+      image: norway,
       link: "https://norwayportal.net/",
-    },
-    {
-      title: "Web Design",
-      description: "quae earum sit quam architecto! Repellat!",
-      image: projectImg,
-      link: "#",
     },
   ];
 
